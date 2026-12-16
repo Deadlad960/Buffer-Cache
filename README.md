@@ -4,7 +4,7 @@ A C-based implementation of a Buffer Cache Management System using Hash Tables, 
 
 ## 📚 Documentation
 
-**[Click here to view the Doxygen Documentation](Docs/html/index.html)**
+**[Click here to view the Doxygen Documentation](Docs/index.html)**
 
 ## 📌 Project Overview
 
